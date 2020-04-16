@@ -5,7 +5,7 @@
 —容器本身仅提供托管运行应用的底层逻辑，而容器编排(Orchestration)才是真正产生价值的位置所在；
 
 Docker Image和读写机制
-image
+![](https://user-images.githubusercontent.com/63331169/79402904-db1fd900-7fbf-11ea-911e-663c9fc6f564.png)
 
 1.Docker镜像含有启动容器所需要的文件系统及其内容，因此，其用于创建并启动docker容器
 a.docker镜像就像KVM镜像一样，包含了启动容器/虚拟机所依赖的所有文件，文件系统
